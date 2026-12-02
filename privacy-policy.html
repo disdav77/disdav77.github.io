@@ -5,71 +5,126 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Neo Nardy — Privacy Policy / Политика конфиденциальности</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; background: #f8fafc; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 820px; margin: 24px auto; padding: 0 16px; line-height: 1.6; color: #1e293b; background: #f8fafc; font-size: 15px; }
+    h1 { font-size: 22px; } h2 { font-size: 17px; margin-top: 22px; }
     h1, h2 { color: #0f172a; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px 28px; margin-bottom: 24px; }
-    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px 24px; margin-bottom: 20px; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+    nav a { margin-right: 14px; }
   </style>
 </head>
 <body>
-  <div class="card">
+  <nav><a href="#ru">Русский</a><a href="#en">English</a></nav>
+
+  <div class="card" id="ru" lang="ru">
     <h1>Политика конфиденциальности — Neo Nardy</h1>
-    <p><strong>Дата вступления в силу:</strong> 28 ноября 2026 г.</p>
-    <p>Настоящая Политика конфиденциальности описывает, какие данные обрабатываются в мобильной игре <strong>Neo Nardy</strong> (<code>com.neonardy.game</code>).</p>
+    <p><strong>Действует с:</strong> 2 декабря 2026 г.</p>
+    <p>Политика описывает, какие данные обрабатывает мобильная игра <strong>Neo Nardy</strong> (<code>com.neonardy.game</code>), зачем, как долго они хранятся и как их удалить. Оператор данных — разработчик игры (контакты в разделе 10).</p>
 
-    <h2>1. Какие данные собираются</h2>
+    <h2>1. Какие данные обрабатываются</h2>
     <ul>
-      <li><strong>Данные аккаунта (по желанию игрока):</strong> при входе через Google или Email/Password (Firebase Authentication) обрабатываются идентификатор пользователя (UID), адрес электронной почты и отображаемое имя. Без входа игра работает локально на устройстве.</li>
-      <li><strong>Игровой прогресс:</strong> рейтинг, уровень, опыт (XP), количество алмазов, статистика матчей, история онлайн-партий и выбранное оформление хранятся локально и (при входе в аккаунт) синхронизируются в облаке Google Firebase Firestore.</li>
-      <li><strong>Реклама и согласие (Google AdMob &amp; UMP):</strong> в бесплатной версии показывается реклама через Google AdMob. Для показа и измерения эффективности рекламы Google может использовать рекламный идентификатор устройства (Advertising ID) и технические данные устройства. Пользователям из ЕЭЗ/Великобритании показывается форма согласия (UMP).</li>
-      <li><strong>Встроенные покупки (Google Play Billing / RevenueCat):</strong> при оформлении подписки Premium информация о статусе подписки обрабатывается через Google Play и RevenueCat. Платёжные реквизиты карты приложению не передаются.</li>
+      <li><strong>Без входа в аккаунт</strong> игра работает локально: прогресс, алмазы, медали, настройки и статистика хранятся только на вашем телефоне и разработчику не передаются.</li>
+      <li><strong>Аккаунт (по желанию):</strong> при входе через Google или по почте (Firebase Authentication) обрабатываются идентификатор пользователя (UID), адрес почты и отображаемое имя.</li>
+      <li><strong>Игровой прогресс в облаке (только при входе):</strong> ник, аватар, рейтинг, уровень, опыт, алмазы, статистика партий, медали, задания и выбранное оформление — в Google Cloud Firestore.</li>
+      <li><strong>Онлайн-игра:</strong> ник, аватар, рейтинг, ходы, эмоции и итог партии видит соперник. Записи онлайн-партий хранятся в базе, пока нужны для проведения матча и рейтинга.</li>
+      <li><strong>Реклама (бесплатная версия):</strong> Google AdMob может обрабатывать рекламный идентификатор устройства (Advertising ID), IP-адрес и технические данные устройства для показа и измерения рекламы.</li>
+      <li><strong>Подписка Premium:</strong> статус подписки проверяется через Google Play и RevenueCat. Платёжные данные карты игре недоступны.</li>
+      <li><strong>Bluetooth:</strong> игра вдвоём по Bluetooth идёт напрямую между двумя телефонами, данные никуда не отправляются. Местоположение не определяется.</li>
+      <li><strong>Уведомления:</strong> напоминания создаются на самом телефоне и отключаются в настройках игры.</li>
     </ul>
 
-    <h2>2. Цели использования данных</h2>
+    <h2>2. Зачем и на каком основании</h2>
     <ul>
-      <li>Авторизация и сохранение игрового прогресса между устройствами.</li>
-      <li>Подбор соперников и проведение онлайн-матчей, ведение рейтинга.</li>
-      <li>Предоставление подписки Premium (отключение рекламы и снятие ограничений) и показ рекламы бесплатным игрокам.</li>
+      <li>Вход, сохранение прогресса и перенос на другое устройство — ваше согласие, которое вы даёте при входе в аккаунт, и исполнение <a href="./terms.html">Условий использования</a>.</li>
+      <li>Онлайн-матчи, подбор соперников и рейтинг — исполнение соглашения.</li>
+      <li>Подписка Premium — исполнение соглашения.</li>
+      <li>Персонализированная реклама — ваше согласие. В ЕЭЗ, Великобритании, Швейцарии и регионах, где это требуется законом, игра показывает форму согласия Google. Без согласия показывается только неперсонализированная реклама.</li>
     </ul>
 
-    <h2>3. Передача третьим лицам</h2>
-    <p>Данные не продаются третьим лицам. Для работы функций используются сертифицированные сервисы: <strong>Google Firebase</strong> (аутентификация и база Firestore), <strong>Google AdMob</strong> (реклама), <strong>Google Play Billing / RevenueCat</strong> (подписки).</p>
+    <h2>3. Кому передаются данные</h2>
+    <p>Мы не продаём персональные данные. Данные обрабатывают только сервисы, без которых функции не работают: Google Firebase (аккаунт и облачное хранение), Google AdMob (реклама), Google Play и RevenueCat (подписка). Серверы этих сервисов могут находиться за пределами вашей страны, в том числе в США и ЕС. Передача выполняется на основании стандартных договорных условий этих компаний.</p>
 
-    <h2>4. Удаление аккаунта и данных</h2>
-    <p>Вы можете в любой момент удалить свой аккаунт и все облачные данные прямо в игре: <strong>Профиль → Удалить аккаунт</strong>. Подробная инструкция также доступна на странице удаления аккаунта.</p>
+    <h2>4. Сколько хранятся данные</h2>
+    <p>Облачные данные хранятся, пока существует ваш аккаунт. После удаления аккаунта они удаляются сразу. Локальные данные хранятся на телефоне, пока вы не удалите их в игре или не удалите игру.</p>
 
-    <h2>5. Контакты</h2>
-    <p>По вопросам конфиденциальности свяжитесь с разработчиком по адресу электронной почты службы поддержки, указанному на странице приложения в Google Play.</p>
+    <h2>5. Как удалить данные прямо в игре</h2>
+    <ul>
+      <li><strong>Настройки → О проекте → Конфиденциальность и данные → Удалить мои данные.</strong> Без аккаунта удаляются все данные на телефоне. С аккаунтом также удаляются аккаунт, облачный прогресс, место в рейтинге и заявки на поиск соперника.</li>
+      <li>Или <strong>Профиль → Удалить</strong> в блоке аккаунта.</li>
+      <li>Подписка Premium отменяется отдельно: Google Play → Подписки.</li>
+    </ul>
+
+    <h2>6. Ваши права</h2>
+    <p>Вы можете узнать, какие данные о вас хранятся, исправить их, удалить, ограничить обработку, получить копию и отозвать согласие на рекламу в любой момент: <strong>Настройки → Конфиденциальность и данные → Согласие на рекламу</strong> или в настройках Android → Google → Реклама. Жители Калифорнии и других штатов США могут отказаться от передачи данных для персонализированной рекламы там же. Вы вправе подать жалобу в надзорный орган своей страны.</p>
+
+    <h2>7. Дети</h2>
+    <p>Игра не предназначена для детей младше 13 лет, и мы сознательно не собираем их данные. Если вы считаете, что ребёнок передал нам данные, напишите нам, и мы их удалим.</p>
+
+    <h2>8. Безопасность</h2>
+    <p>Данные передаются по защищённому соединению (HTTPS/TLS). Доступ к облачным данным ограничен правилами базы: игрок видит и меняет только свой профиль.</p>
+
+    <h2>9. Изменения</h2>
+    <p>При изменении политики мы обновим дату вверху страницы. О существенных изменениях сообщим в игре.</p>
+
+    <h2>10. Контакты</h2>
+    <p>Вопросы о данных и запросы на удаление: <a href="mailto:disdav77@gmail.com">disdav77@gmail.com</a> (тот же адрес указан на странице игры в Google Play).</p>
   </div>
 
-  <div class="card" lang="en">
+  <div class="card" id="en" lang="en">
     <h1>Privacy Policy — Neo Nardy</h1>
-    <p><strong>Effective Date:</strong> November 28, 2026</p>
-    <p>This Privacy Policy explains how data is handled in the mobile game <strong>Neo Nardy</strong> (<code>com.neonardy.game</code>).</p>
+    <p><strong>Effective:</strong> December 2, 2026</p>
+    <p>This policy explains what data the mobile game <strong>Neo Nardy</strong> (<code>com.neonardy.game</code>) processes, why, for how long, and how to delete it. The data controller is the game's developer (contact in section 10).</p>
 
-    <h2>1. Data We Collect</h2>
+    <h2>1. Data we process</h2>
     <ul>
-      <li><strong>Account Information (Optional):</strong> When signing in with Google or Email/Password via Firebase Authentication, we process your user ID (UID), email address, and display name. Playing as a guest stores progress locally on your device only.</li>
-      <li><strong>Game Progress &amp; Match Data:</strong> Rating, level, XP, diamonds, match statistics, online match history, and equipped cosmetics are stored locally and, when signed in, synced via Google Cloud Firestore.</li>
-      <li><strong>Advertising &amp; Consent (Google AdMob &amp; UMP):</strong> The free version displays ads via Google AdMob, which may collect device Advertising ID and technical diagnostics. EEA/UK users are presented with a Google UMP consent dialog.</li>
-      <li><strong>In-App Subscriptions (Google Play Billing / RevenueCat):</strong> Subscription entitlements (Premium) are verified via Google Play and RevenueCat. Payment card details are never accessible to the app.</li>
+      <li><strong>Without signing in</strong> the game runs locally: progress, diamonds, medals, settings and stats stay on your phone and are never sent to the developer.</li>
+      <li><strong>Account (optional):</strong> signing in with Google or email (Firebase Authentication) processes your user ID (UID), email address and display name.</li>
+      <li><strong>Cloud progress (signed-in only):</strong> nickname, avatar, rating, level, XP, diamonds, match stats, medals, quests and cosmetics, stored in Google Cloud Firestore.</li>
+      <li><strong>Online play:</strong> your opponent sees your nickname, avatar, rating, moves, emotes and the result. Online match records are kept as long as needed to run matches and the rating.</li>
+      <li><strong>Ads (free version):</strong> Google AdMob may process the device Advertising ID, IP address and technical device data to serve and measure ads.</li>
+      <li><strong>Premium subscription:</strong> verified via Google Play and RevenueCat. The game never sees your card details.</li>
+      <li><strong>Bluetooth:</strong> two-player Bluetooth games run directly between two phones; nothing is uploaded. Location is not collected.</li>
+      <li><strong>Notifications:</strong> reminders are created on the phone itself and can be turned off in the game settings.</li>
     </ul>
 
-    <h2>2. How We Use Data</h2>
+    <h2>2. Purposes and legal bases</h2>
     <ul>
-      <li>To authenticate players and sync progress across devices.</li>
-      <li>To provide online matchmaking, real-time gameplay, and leaderboards.</li>
-      <li>To validate Premium subscriptions and deliver rewarded/interstitial ads.</li>
+      <li>Sign-in, saving progress and moving it to another device — your consent given when signing in, and performance of the <a href="./terms.html">Terms of use</a>.</li>
+      <li>Online matches, matchmaking and rating — performance of the agreement.</li>
+      <li>Premium subscription — performance of the agreement.</li>
+      <li>Personalised ads — your consent. In the EEA, UK, Switzerland and wherever the law requires it, the game shows Google's consent form. Without consent only non-personalised ads are shown.</li>
     </ul>
 
-    <h2>3. Third-Party Services</h2>
-    <p>We do not sell personal data. Core infrastructure is provided by <strong>Google Firebase</strong>, <strong>Google AdMob</strong>, and <strong>Google Play Billing / RevenueCat</strong>.</p>
+    <h2>3. Who receives data</h2>
+    <p>We do not sell personal data. Data is processed only by services the features need: Google Firebase (account and cloud storage), Google AdMob (ads), Google Play and RevenueCat (subscription). Their servers may be located outside your country, including the US and the EU; transfers rely on these companies' standard contractual clauses.</p>
 
-    <h2>4. Account &amp; Data Deletion</h2>
-    <p>You can permanently delete your account and cloud data anytime inside the app via <strong>Profile → Delete Account</strong>, or follow the instructions on the Delete Account page.</p>
+    <h2>4. Retention</h2>
+    <p>Cloud data is kept while your account exists and is deleted immediately when you delete the account. Local data stays on the phone until you delete it in the game or uninstall the game.</p>
 
-    <h2>5. Contact</h2>
-    <p>For privacy inquiries, contact the developer at the support email listed on the Google Play store listing.</p>
+    <h2>5. Deleting your data in the game</h2>
+    <ul>
+      <li><strong>Settings → About → Privacy &amp; data → Delete my data.</strong> As a guest this erases all data on the phone; when signed in it also deletes your account, cloud progress, leaderboard entry and matchmaking tickets.</li>
+      <li>Or <strong>Profile → Delete</strong> in the account card.</li>
+      <li>Cancel Premium separately in Google Play → Subscriptions.</li>
+    </ul>
+
+    <h2>6. Your rights</h2>
+    <p>You may access, correct, delete, restrict, or receive a copy of your data, and withdraw ad consent at any time in <strong>Settings → Privacy &amp; data → Ad consent</strong> or Android Settings → Google → Ads. California and other US state residents can opt out of sharing for targeted advertising in the same place. You may lodge a complaint with your local data protection authority.</p>
+
+    <h2>7. Children</h2>
+    <p>The game is not directed at children under 13 and we do not knowingly collect their data. If you believe a child has provided data, contact us and we will delete it.</p>
+
+    <h2>8. Security</h2>
+    <p>Data travels over encrypted connections (HTTPS/TLS). Database rules let each player read and change only their own profile.</p>
+
+    <h2>9. Changes</h2>
+    <p>We will update the date above when this policy changes and announce material changes in the game.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions and deletion requests: <a href="mailto:disdav77@gmail.com">disdav77@gmail.com</a> (the same address is listed on the game's Google Play page).</p>
   </div>
+  <script>
+    if (/[?&]lang=(en|de|tr|es|ar|hy|ka)\b/.test(location.search)) { var en = document.getElementById('en'); if (en) en.scrollIntoView(); }
+  </script>
 </body>
 </html>
